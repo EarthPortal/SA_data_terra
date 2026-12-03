@@ -442,6 +442,7 @@
         <http://vocab.nerc.ac.uk/collection/P03/current/C035/>,
         <http://vocab.nerc.ac.uk/collection/P03/current/C055/>,
         <http://vocab.nerc.ac.uk/collection/P03/current/H001/>,
+        <http://vocab.nerc.ac.uk/collection/P03/current/OGHA/>,
         <http://vocab.nerc.ac.uk/collection/P08/current/DS02/>,
         <http://vocab.nerc.ac.uk/collection/P08/current/DS10/>,
         <http://vocab.nerc.ac.uk/collection/P08/current/DS12/> ;
