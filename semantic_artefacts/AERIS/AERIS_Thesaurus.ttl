@@ -3030,6 +3030,8 @@
 
 <https://vocab.aeris-data.fr/project/28822cd0-9a8c-951b-2e5f-ba5821a8c725> skos:inScheme <https://w3id.org/earthsemantics/AERIS_THES/thesaurus> .
 
+<https://vocab.aeris-data.fr/project/2900a493-8d26-44d5-9fff-cc26f34070b6> skos:inScheme <https://w3id.org/earthsemantics/AERIS_THES/thesaurus> .
+
 <https://vocab.aeris-data.fr/project/293ddd27-eb97-41a5-9898-80765d4a4bc9> skos:inScheme <https://w3id.org/earthsemantics/AERIS_THES/thesaurus> .
 
 <https://vocab.aeris-data.fr/project/2fea694b-7a95-42b6-a371-88ed4dbf5104> skos:inScheme <https://w3id.org/earthsemantics/AERIS_THES/thesaurus> .
