@@ -3362,6 +3362,8 @@
 
 <https://vocab.aeris-data.fr/project/f81580a8-7320-43f1-a1ba-aaaf8104ecbc> skos:inScheme <https://w3id.org/earthsemantics/AERIS_THES/thesaurus> .
 
+<https://vocab.aeris-data.fr/project/f85bcabe-0a75-4f1e-aa06-566125beaaa5> skos:inScheme <https://w3id.org/earthsemantics/AERIS_THES/thesaurus> .
+
 <https://vocab.aeris-data.fr/project/f8ac14ee-b9e3-458b-bb42-a9f9cb23e4ab> skos:inScheme <https://w3id.org/earthsemantics/AERIS_THES/thesaurus> .
 
 <https://vocab.aeris-data.fr/project/fe8d1fd8-505f-4478-aa4d-3ef39a8b6b1e> skos:broader <https://w3id.org/earthsemantics/AERIS_THES/projects> ;
